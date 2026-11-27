@@ -1,0 +1,7 @@
+{
+  "name": "obsidian-graph",
+  "version": "0.1.0",
+  "description": "Obsidian-style graph view of a vault's [[wikilinks]] in a pane: /graph",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

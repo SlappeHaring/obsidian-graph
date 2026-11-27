@@ -1,0 +1,5 @@
+{
+  "name": "obsidian-graph",
+  "owner": { "name": "rookmelder" },
+  "plugins": [{ "name": "obsidian-graph", "source": "./" }]
+}
