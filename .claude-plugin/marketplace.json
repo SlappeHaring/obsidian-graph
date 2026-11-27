@@ -1,5 +1,5 @@
 {
   "name": "obsidian-graph",
-  "owner": { "name": "rookmelder" },
+  "owner": { "name": "SlappeHaring" },
   "plugins": [{ "name": "obsidian-graph", "source": "./" }]
 }

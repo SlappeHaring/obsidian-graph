@@ -19,10 +19,10 @@ Claude writes a note.
 At the prompt of a Claude Code terminal session:
 
 ```
-/plugin install obsidian-graph --marketplace rookmelder/obsidian-graph
+/plugin install obsidian-graph --marketplace SlappeHaring/obsidian-graph
 ```
 
-From a shell: `claude plugin install obsidian-graph --marketplace rookmelder/obsidian-graph`.
+From a shell: `claude plugin install obsidian-graph --marketplace SlappeHaring/obsidian-graph`.
 Then type `/graph`.
 
 ## Use
